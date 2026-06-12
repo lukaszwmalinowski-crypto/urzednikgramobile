@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Urzędnik: Misja Pieczątka</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="Urzędnik: Misja Pieczątka">
+        <div class="hud">
+          <div>
+            <span class="label">Pieczątki</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">Życia</span>
+            <strong id="lives">3</strong>
+          </div>
+          <div>
+            <span class="label">Czas</span>
+            <strong id="time">90</strong>
+          </div>
+          <div>
+            <span class="label">Plansza</span>
+            <strong id="stage">1/3</strong>
+          </div>
+        </div>
+
+        <canvas id="game" width="960" height="540" aria-label="Gra platformowa"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="logo" aria-label="Urzędnik: Misja Pieczątka">
+            <span class="logo-mark">
+              <span class="stamp-top"></span>
+              <span class="stamp-face">OK</span>
+            </span>
+            <h1>
+              <span>Urzędnik</span>
+              <strong>Misja Pieczątka</strong>
+            </h1>
+          </div>
+          <p>Zbierz pieczątki do wniosku, omiń przeszkadzaczy i złóż komplet w okienku.</p>
+          <button id="startButton" type="button">Start</button>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Sterowanie">
+        <div><kbd>A</kbd><kbd>D</kbd> lub <kbd>←</kbd><kbd>→</kbd> ruch</div>
+        <div><kbd>Spacja</kbd> lub <kbd>W</kbd> skok</div>
+        <div><kbd>M</kbd> rzut biurowym fantem</div>
+        <div><kbd>R</kbd> restart</div>
+      </aside>
+
+      <nav class="touch-controls" aria-label="Sterowanie dotykowe">
+        <div class="touch-pad">
+          <button class="touch-button" data-touch="left" type="button" aria-label="Idź w lewo">←</button>
+          <button class="touch-button" data-touch="right" type="button" aria-label="Idź w prawo">→</button>
+        </div>
+        <div class="touch-pad">
+          <button class="touch-button action" data-touch="jump" type="button" aria-label="Skok">SKOK</button>
+          <button class="touch-button action" data-touch="shoot" type="button" aria-label="Rzut">RZUT</button>
+        </div>
+      </nav>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
